@@ -1,38 +1,26 @@
-# RIDA
 <div align="center">
 
 # rida naveed
 
 computer science student  
-learning • building • growing  
+curious mind • quiet builder • consistent learner  
 
 </div>
 
 ---
 
-### about
-- interested in computer science
-- learning core concepts
-- exploring problem solving
+### currently
+- studying computer science  
+- learning cybersecurity and networking  
+- building small things that make sense  
 
 ---
 
-### tech
-c • c++ • python  
-html • css  
-git • github  
+### tools i use
+```text
+python  
+html  •  css  
+git  •  github
 
----
+![](https://github-readme-streak-stats.herokuapp.com/?user=ridanaveed&hide_border=true)
 
-### focus
-- fundamentals  
-- consistency  
-- small projects  
-
----
-
-<div align="center">
-
-quiet progress adds up.
-
-</div>
